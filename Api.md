@@ -13,12 +13,13 @@
 {
   statusCode: 200,
   message: 'Retrieving organisations',
-  payload: {
-    <organisation_id>: {
+  payload: [
+    { 
+      id: <organisation_id>,
       name: <login>,
       image: <avatar_url>
     }, ...
-  }
+  ]
 }
 ```
 
@@ -39,20 +40,20 @@ Based on: `curl https://api.github.com/users/shouston3/repos`
 {
   statusCode: 200,
   message: 'Retrieving repositories',
-  payload: {
-    <repo_id>: {
-      owner: {
+  payload: [
+    {
+      id: <reop_id>,
+      organisation: {
+        id: <organisation_id>,
         name: <login>,
-        owner_id: <owner_id>
-        image: <avatar_url>,
-        owner_url: <url>
+        image: <avatar_url>
       },
       name: <name>,
       open_issues_count: <open_issues_count>,
       last_update: <updated_at>,
       repo_url: <url>
     }, ...
-  }
+  ]
 }
 ```
 
@@ -75,8 +76,9 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
     open_issues_count: <open_issues_count>,
     last_update: <updated_at>,
     repo_url: <url>,
-    issues: {
-      issue_id: {
+    issues: [
+      {
+        issue_id: <issue_id>,
         issue_title: <issue_title>,
         issue_labels: [
           {
@@ -85,7 +87,7 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
           }, ...
         ]
       }, ...
-    }
+    ]
   }
 }
 ```
