@@ -1,3 +1,29 @@
+## GET :: `/orgs` (without cookie)
+-- Attempts to get all organisations --
+```
+{
+  statusCode: 401,
+  message: 'No valid cookie present'
+  payload: {}
+}
+```
+
+## GET :: `/orgs` (with valid cookie)
+```
+{
+  statusCode: 200,
+  message: 'Retrieving organisations',
+  payload: {
+    <organisation_id>: {
+      name: <login>,
+      owner_id: <owner_id>
+      image: <avatar_url>,
+      owner_url: <url>
+    }, ...
+  }
+}
+```
+
 ## GET :: `/repos` (without cookie)
 -- Attempts to get all repos -- 
 ```
