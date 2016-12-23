@@ -16,9 +16,7 @@
   payload: {
     <organisation_id>: {
       name: <login>,
-      owner_id: <owner_id>
-      image: <avatar_url>,
-      owner_url: <url>
+      image: <avatar_url>
     }, ...
   }
 }
