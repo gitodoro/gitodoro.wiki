@@ -92,7 +92,7 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
 }
 ```
 
-## POST :: `/repos/{repo_id}/{issue_id}/start`
+## POST :: `/issue/{issue_id}/start`
 -- Starts an issue (Assigns it and adds the in progress label) --
 ```
 {
@@ -102,7 +102,7 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
 }
 ```
 
-## POST :: `/repos/{repo_id}/{issue_id}/stop`
+## POST :: `/issue/{issue_id}/stop`
 -- Stops working on an issue (Removes the in progress label and doesn't assign it) --
 ```
 {
