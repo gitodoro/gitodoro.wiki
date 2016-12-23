@@ -2,7 +2,6 @@
 -- Attempts to get all organisations --
 ```
 {
-  statusCode: 401,
   message: 'No valid cookie present'
   payload: {}
 }
@@ -11,7 +10,6 @@
 ## GET :: `/orgs` (with valid cookie)
 ```
 {
-  statusCode: 200,
   message: 'Retrieving organisations',
   payload: [
     { 
@@ -27,7 +25,6 @@
 -- Attempts to get all repos -- 
 ```
 {
-  statusCode: 401,
   message: 'No valid cookie present'
   payload: {}
 }
@@ -38,7 +35,6 @@
 Based on: `curl https://api.github.com/users/shouston3/repos`
 ```
 {
-  statusCode: 200,
   message: 'Retrieving repositories',
   payload: [
     {
@@ -62,7 +58,6 @@ Based on: `curl https://api.github.com/users/shouston3/repos`
 Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https://api.github.com/repos/gitodoro/gitodoro/issues`
 ```
 {
-  statusCode: 200,
   message: 'Retrieving repository {repo_id}',
   payload: {
     id: <id>
@@ -96,7 +91,6 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
 -- Starts an issue (Assigns it and adds the in progress label) --
 ```
 {
-  statusCode: 200,
   message: 'Issue {issue_id} started',
   payload: {}
 }
@@ -106,7 +100,6 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
 -- Stops working on an issue (Removes the in progress label and doesn't assign it) --
 ```
 {
-  statusCode: 200,
   message: 'Issue {issue_id} stopped',
   payload: {}
 }
