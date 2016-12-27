@@ -1,6 +1,6 @@
 Key value pairs:
 
-* view: 'org'(default)/'repo'/'timer'
+* view: 'orgs'(default)/'repos'/'issues'/'timer'
 * org: org_id
 * repo: repo_id
 * issue: issue_id
