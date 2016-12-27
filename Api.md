@@ -31,44 +31,12 @@
       owner: {
         name: <login>,
         id: <id>
-        image: <avatar_url>,
-        owner_url: <url>
-      },
-      name: <name>,
-      last_update: <updated_at>,
-      repo_url: <url>,
-    }, ...
-  ]
-}
-```
-
-## GET :: `/repos` (without cookie)
--- Attempts to get all repos -- 
-```
-{
-  message: 'No valid cookie present'
-  payload: {}
-}
-```
-
-##GET :: `/repos` (with valid cookie)
--- Gets a list of all repos --
-Based on: `curl https://api.github.com/users/shouston3/repos`
-```
-{
-  message: 'Retrieving repositories',
-  payload: [
-    {
-      id: <reop_id>,
-      organisation: {
-        id: <organisation_id>,
-        name: <login>,
         image: <avatar_url>
       },
       name: <name>,
       open_issues_count: <open_issues_count>,
       last_update: <updated_at>,
-      repo_url: <url>
+      repo_url: <url>,
     }, ...
   ]
 }
