@@ -20,6 +20,27 @@
   ]
 }
 ```
+## GET :: `/orgs/{org_id}`
+-- Gets repos for a specific organisation --
+```
+{
+  message: 'Retrieving organisation {org_id}',
+  payload: [
+    {
+      id: <id>
+      owner: {
+        name: <login>,
+        id: <id>
+        image: <avatar_url>,
+        owner_url: <url>
+      },
+      name: <name>,
+      last_update: <updated_at>,
+      repo_url: <url>,
+    }, ...
+  ]
+}
+```
 
 ## GET :: `/repos` (without cookie)
 -- Attempts to get all repos -- 
