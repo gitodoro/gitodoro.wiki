@@ -1,4 +1,4 @@
-`METHOD - /{endpoint}` :: without a valid cookie
+`GET/POST - /{endpoint}` :: without a valid cookie
 
 `GET - /orgs` :: gets all organisations of authenticated user
 
