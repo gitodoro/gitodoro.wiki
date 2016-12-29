@@ -9,6 +9,7 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
     {
       id: <issue_id>,
       title: <issue_title>,
+      number: <issue_number>,
       labels: [
         {
           name: <label_name>,
