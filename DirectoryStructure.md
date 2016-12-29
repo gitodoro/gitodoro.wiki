@@ -11,7 +11,7 @@
                 └── index.js   <---- entry point for `rollup`
             └── styles   <---- all sass
                 └── base.scss   <---- entry point for `sass`
-    ├── test  # Follows the same folder structure as `src`
+    ├── test   <---- Follows the same folder structure as `src`
     ├── README.md
     ├── package.json
     └── ...
