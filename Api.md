@@ -1,5 +1,4 @@
-## GET :: `/orgs` (without cookie)
--- Attempts to get all organisations --
+## GET :: `/orgs` or `/repos` or `/issues`... (without valid cookie)
 ```
 {
   message: 'No valid cookie present'
@@ -7,7 +6,7 @@
 }
 ```
 
-## GET :: `/orgs` (with valid cookie)
+## GET :: `/orgs`
 ```
 {
   message: 'Retrieving organisations',
@@ -20,19 +19,12 @@
   ]
 }
 ```
-## GET :: `/orgs/{org_id}`
--- Gets repos for a specific organisation --
+## GET :: `/repos/{org_id}`
 ```
 {
-  message: 'Retrieving organisation {org_id}',
+  message: 'Retrieving repos for organisation: {org_id}',
   payload: [
     {
-      id: <id>
-      owner: {
-        name: <login>,
-        id: <id>
-        image: <avatar_url>
-      },
       name: <name>,
       open_issues_count: <open_issues_count>,
       last_update: <updated_at>,
@@ -42,37 +34,29 @@
 }
 ```
 
-## GET :: `/repos/{repo_id}` (If cookie is invalid, will give the same response as `/repos` - same for subsequent requests)
--- Gets more specific information about a specific repo --
+## GET :: `/issues/{repo_id}`
 Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https://api.github.com/repos/gitodoro/gitodoro/issues`
 ```
 {
-  message: 'Retrieving repository {repo_id}',
-  payload: {
-    id: <id>
-    owner: {
-      name: <login>,
-      id: <id>
-      image: <avatar_url>,
-      owner_url: <url>
-    },
-    name: <name>,
-    open_issues_count: <open_issues_count>,
-    last_update: <updated_at>,
-    repo_url: <url>,
-    issues: [
-      {
-        issue_id: <issue_id>,
-        issue_title: <issue_title>,
-        issue_labels: [
-          {
-            label_name: <label_name>,
-            label_color: <label_color>
-          }, ...
-        ]
-      }, ...
-    ]
-  }
+  message: 'Retrieving issues for repo: {repo_id}',
+  payload: [
+    {
+      issue_id: <issue_id>,
+      issue_title: <issue_title>,
+      issue_labels: [
+        {
+          label_name: <label_name>,
+          label_color: <label_color>
+        }, ...
+      ],
+      issue_assignees: [
+        {
+          name: <name>,
+          image: <avatar_url>
+        }, ...
+      ]
+    }, ...
+  ]
 }
 ```
 
