@@ -1,3 +1,5 @@
+[[Api|Api]]
+
 ## GET :: `/orgs` or `/repos` or `/issues`... (without valid cookie)
 ```
 {
