@@ -8,8 +8,8 @@
 * [[Api|Api]]
   * [[GET/POST :: /{endpoint}|cookie]]
   * [[GET :: /orgs|orgs]]
-  * [[GET :: /repos/{org_id}|repos]]
-  * [[GET :: /issues/{repo_id}|issues]]
+  * [[GET :: /repos/{org_name}|repos]]
+  * [[GET :: /issues/{org_name}/{repo_name}|issues]]
   * [[POST :: /issue/{issue_id}/start|start]]
   * [[POST :: /issue/{issue_id}/stop|stop]]
 * Local Storage
