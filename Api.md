@@ -1,3 +1,5 @@
+`METHOD - /{endpoint}` :: without a valid cookie
+
 `GET - /orgs` :: gets all organisations of authenticated user
 
 `GET - /repos/{org_id}` :: gets all repos of an organisation
