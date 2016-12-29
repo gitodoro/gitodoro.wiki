@@ -10,6 +10,7 @@ Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https:
       id: <issue_id>,
       title: <issue_title>,
       number: <issue_number>,
+      description: <issue_body>,
       labels: [
         {
           name: <label_name>,
