@@ -6,6 +6,7 @@
   * [[Directory Structure|DirectoryStructure]]
   * [[Color Scheme|ColorScheme]]
 * [[Api|Api]]
+  * [[GET/POST :: /{endpoint}|cookie]]
   * [[GET :: /orgs|orgs]]
   * [[GET :: /repos/{org_id}|repos]]
   * [[GET :: /issues/{repo_id}|issues]]
