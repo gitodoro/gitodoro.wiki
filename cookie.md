@@ -1,4 +1,4 @@
-[[Api Contents page|Api]]
+## [[Back to Api Contents page|Api]]
 
 ## GET :: `/orgs` or `/repos` or `/issues`... (without valid cookie)
 ```
