@@ -1,9 +1,9 @@
 ## [[Back to Api Contents page|Api]]
 
-## GET :: `/repos/{org_id}`
+## GET :: `/repos/{org_name}`
 ```
 {
-  message: 'Retrieving repos for organisation: {org_id}',
+  message: 'Retrieving repos for organisation: {org_name}',
   payload: [
     {
       name: <name>,
