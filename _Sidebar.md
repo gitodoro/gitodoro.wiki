@@ -5,7 +5,7 @@
   * [[Quick Start Guide|QuickStart]]
   * [[Directory Structure|DirectoryStructure]]
   * [[Color Scheme|ColorScheme]]
-* Api
+* [[Api|Api]]
   * [[GET :: /orgs|orgs]]
   * [[GET :: /repos/{org_id}|repos]]
   * [[GET :: /issues/{repo_id}|issues]]
