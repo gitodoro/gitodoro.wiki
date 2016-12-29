@@ -1,3 +1,5 @@
+## [[Back to Api Contents page|Api]]
+
 ## GET :: `/issues/{repo_id}`
 Based on: `curl https://api.github.com/repos/gitodoro/gitodoro` and `curl https://api.github.com/repos/gitodoro/gitodoro/issues`
 ```
