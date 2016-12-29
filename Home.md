@@ -1,11 +1,11 @@
-### Gitodoro wiki!
+## Gitodoro wiki!
 
-##### Misc
+#### Misc
   * [[Quick Start Guide|QuickStart]]
   * [[Directory Structure|DirectoryStructure]]
   * [[Color Scheme|ColorScheme]]
 
-##### [[Api|Api]]
+#### [[Api|Api]]
   * [[GET/POST :: /{endpoint}|cookie]]
   * [[GET :: /orgs|orgs]]
   * [[GET :: /repos/{org_id}|repos]]
@@ -13,5 +13,5 @@
   * [[POST :: /issue/{issue_id}/start|start]]
   * [[POST :: /issue/{issue_id}/stop|stop]]
 
-##### Local Storage
+#### Local Storage
   * [[Local Storage|LocalStorage]]
